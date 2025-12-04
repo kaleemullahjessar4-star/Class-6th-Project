@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Educators Kotri Campus – Winter PTM</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto&display=swap" rel="stylesheet">
+
+<style>
+/* ---------------- Body & Background ---------------- */
+body {
+    margin: 0;
+    font-family: 'Roboto', Arial, sans-serif;
+    background: linear-gradient(to bottom, #cfe9ff, #e8f6ff);
+    overflow-x: hidden;
+    color: #002a45;
+}
+
+/* ---------------- Navigation Bar ---------------- */
+.navbar {
+    background: rgba(0, 40, 70, 0.8);
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.navbar a:hover {
+    color: #a8e8ff;
+}
+
+/* ---------------- Header ---------------- */
+.header {
+    text-align: center;
+    padding: 80px 20px;
+    color: white;
+    text-shadow: 2px 2px 12px black;
+    animation: fadeIn 2s ease-in-out;
+}
+.header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 55px;
+    margin: 0;
+    font-weight: 700;
+    animation: slideDown 2.2s ease-in-out;
+}
+.header h2 {
+    margin-top: 10px;
+    font-size: 28px;
+    animation: slideUp 2s ease-in-out;
+}
+
+/* ---------------- Sections & Boxes ---------------- */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+.box {
+    background: rgba(255, 255, 255, 0.85);
+    margin: auto;
+    max-width: 900px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.2);
+    backdrop-filter: blur(5px);
+    animation: fadeIn 1.5s ease-in-out;
+}
+.box h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #003355;
+    margin-bottom: 15px;
+}
+.students {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 30px;
+    font-weight: bold;
+}
+
+/* ---------------- Footer ---------------- */
+.footer {
+    background: rgba(0, 40, 70, 0.9);
+    padding: 20px;
+    text-align: center;
+    color: white;
+    margin-top: 40px;
+}
+
+/* ---------------- Animations ---------------- */
+@keyframes fadeIn {from {opacity: 0;} to {opacity:1;}}
+@keyframes slideDown {from {transform: translateY(-40px); opacity:0;} to {transform: translateY(0); opacity:1;}}
+@keyframes slideUp {from {transform: translateY(40px); opacity:0;} to {transform: translateY(0); opacity:1;}}
+
+/* ---------------- Snowfall ---------------- */
+.snowflake {
+    position: fixed;
+    top: -10px;
+    z-index: 9999;
+    pointer-events: none;
+    color: white;
+    font-size: 1em;
+    user-select: none;
+    animation-name: fall, sway;
+    animation-iteration-count: infinite;
+}
+@keyframes fall {
+    0% {transform: translateY(-10px);}
+    100% {transform: translateY(110vh);}
+}
+@keyframes sway {
+    0%, 100% {transform: translateX(0);}
+    50% {transform: translateX(20px);}
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 600px) {
+    .header h1 {font-size: 36px;}
+    .header h2 {font-size: 20px;}
+    .navbar a {font-size: 16px;}
+    .box {padding: 20px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Snowfall -->
+<script>
+function createSnowflake() {
+    const snowflake = document.createElement('div');
+    snowflake.classList.add('snowflake');
+    snowflake.style.left = Math.random() * window.innerWidth + 'px';
+    snowflake.style.fontSize = (Math.random() * 10 + 10) + 'px';
+    snowflake.style.opacity = Math.random();
+    snowflake.innerHTML = '❄';
+    snowflake.style.animationDuration = (Math.random() * 5 + 5) + 's';
+    document.body.appendChild(snowflake);
+
+    setTimeout(() => {
+        snowflake.remove();
+    }, 10000);
+}
+setInterval(createSnowflake, 200);
+</script>
+
+<!-- Navigation -->
+<div class="navbar">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#students">Students</a>
+    <a href="#activities">Activities</a>
+    <a href="#ptm">PTM</a>
+    <a href="#ai">AI</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<!-- Header -->
+<div class="header" id="home">
+    <h1>The Educators Kotri Campus</h1>
+    <h2>❄️ Winter PTM Special Website ❄️</h2>
+</div>
+
+<!-- About School -->
+<div class="section" id="about">
+    <div class="box">
+        <h2>🏫 About Our School</h2>
+        <p style="font-size:18px;">
+            The Educators Kotri Campus is dedicated to providing a safe, inspiring, and nurturing environment for every student.  
+            We focus on academic excellence, character development, and creativity.  
+            Our winter-themed projects and activities help students explore new ideas while enjoying learning.
+        </p>
+    </div>
+</div>
+
+<!-- Student Team -->
+<div class="section" id="students">
+    <div class="box">
+        <h2>👨‍🎓 Created by Class 6 Students</h2>
+        <p style="font-size:18px;">We are a team of 8 students:</p>
+        <div class="students">
+            Bushra Asif <br>
+            Jahangir Bhutto <br>
+            Tashifa Phataan <br>
+            Sayeda Qalb-e-Zehra <br>
+            Murk Fatima <br>
+            Awais Raza <br>
+            Junaid <br>
+            Faizan Ali
+        </div>
+        <p style="margin-top:20px; font-size:18px;">
+            We proudly built this website with the help of **AI technology**, showing how students can innovate and bring their ideas to life.
+        </p>
+    </div>
+</div>
+
+<!-- Class Activities -->
+<div class="section" id="activities">
+    <div class="box">
+        <h2>📚 Class Activities</h2>
+        <p style="font-size:18px;">
+            Our Class 6 students actively participate in creative projects, group activities, science experiments, and seasonal winter events.  
+            These activities help them build confidence, teamwork, and problem-solving skills, making learning both fun and meaningful.
+        </p>
+    </div>
+</div>
+
+<!-- PTM Message -->
+<div class="section" id="ptm">
+    <div class="box">
+        <h2>🎉 Welcome Parents to PTM! 🎉</h2>
+        <p style="font-size:18px;">
+            Dear Parents, we warmly welcome you to our Parent-Teacher Meeting.  
+            This is a wonderful opportunity to discuss your child’s progress, achievements, and areas for improvement.  
+            Your involvement is vital in shaping your child’s future. Together, let’s create a nurturing and inspiring environment where learning is joyful and growth is limitless.
+        </p>
+    </div>
+</div>
+
+<!-- AI Importance -->
+<div class="section" id="ai">
+    <div class="box">
+        <h2>🤖 Why AI Matters Today</h2>
+        <p style="font-size:18px;">
+            AI (Artificial Intelligence) is transforming education and daily life.  
+            It helps students learn faster, solve problems, and explore creativity.  
+            AI is an essential skill for tomorrow’s world and prepares students for a bright future.
+        </p>
+    </div>
+</div>
+
+<!-- Contact -->
+<div class="section" id="contact">
+    <div class="box">
+        <h2>📬 Contact & Feedback</h2>
+        <p style="font-size:18px;">
+            We welcome your suggestions, feedback, and questions. Feel free to reach out via email or phone.  
+            Together, we can make learning joyful and effective for every child.
+        </p>
+    </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    © 2025 – The Educators Kotri Campus | Class 6 Winter Project
+</div>
+
+</body>
+</html>
